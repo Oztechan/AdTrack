@@ -67,6 +67,7 @@ android-userMessagingPlatform = { module = "com.google.android.ump:user-messagin
 android-desugaring = { module = "com.android.tools:desugar_jdk_libs", version.ref = "androidDesugaring" }
 android-firebaseBom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
 android-firebaseAnalytics = { module = "com.google.firebase:firebase-analytics" }
+android-roborazzi = { module = "io.github.takahirom.roborazzi:roborazzi", version.ref = "roborazzi" }
 android-roborazziCompose = { module = "io.github.takahirom.roborazzi:roborazzi-compose", version.ref = "roborazzi" }
 android-robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
 android-junit = { module = "junit:junit", version.ref = "junit" }

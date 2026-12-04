@@ -110,6 +110,11 @@ kotlin {
             libs.android.apply {
                 implementation(junit)
                 implementation(robolectric)
+                // captureRoboImage's roborazziOptions default is typed RoborazziOptions, which
+                // lives in the core artifact; without it on the compile classpath Kotlin 2.5
+                // reports "Cannot access class ... in the parameter type when a default value of
+                // that parameter is in use", and allWarningsAsErrors turns that into a failure.
+                implementation(roborazzi)
                 implementation(roborazziCompose)
                 implementation(composeUiTestJunit4)
                 implementation(composeUiTestManifest)
