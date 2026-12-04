@@ -1,4 +1,4 @@
-TEAM_ID=
+TEAM_ID=Q5WB95G58X
 BUNDLE_ID=com.oztechan.adtrack
 APP_NAME=AdTrack
 // AdMob App ID injected into Info.plist as $(ADMOB_APP_ID). Google's public iOS test App ID by
