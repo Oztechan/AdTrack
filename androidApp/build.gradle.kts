@@ -19,6 +19,7 @@ plugins {
 android {
     namespace = "${ProjectSettings.PROJECT_ID}.android"
     compileSdk = ProjectSettings.COMPILE_SDK_VERSION
+    compileSdkMinor = ProjectSettings.COMPILE_SDK_MINOR_VERSION
 
     defaultConfig {
         applicationId = ProjectSettings.PROJECT_ID

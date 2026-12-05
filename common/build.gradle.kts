@@ -133,6 +133,7 @@ kotlin {
 android {
     namespace = ProjectSettings.PROJECT_ID
     compileSdk = ProjectSettings.COMPILE_SDK_VERSION
+    compileSdkMinor = ProjectSettings.COMPILE_SDK_MINOR_VERSION
 
     defaultConfig {
         minSdk = ProjectSettings.MIN_SDK_VERSION
