@@ -23,6 +23,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.oztechan.adtrack.core.util.formatCurrency
 import com.oztechan.adtrack.domain.model.AdFormat
@@ -33,7 +34,6 @@ import com.oztechan.adtrack.domain.model.Period
 import com.oztechan.adtrack.domain.model.RevenueSummary
 import com.oztechan.adtrack.ui.theme.AdTrackTheme
 import com.oztechan.adtrack.ui.theme.LocalAdTrackColors
-import org.jetbrains.compose.ui.tooling.preview.Preview
 import kotlin.math.abs
 
 fun AppPlatform.label(): String? = when (this) {
