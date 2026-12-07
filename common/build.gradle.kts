@@ -50,7 +50,7 @@ val interstitialAdUnitIdIos = secret("ADMOB_INTERSTITIAL_UNIT_ID_IOS", "ca-app-p
 kotlin {
     androidTarget()
 
-    listOf(iosX64(), iosArm64(), iosSimulatorArm64()).forEach { iosTarget ->
+    listOf(iosArm64(), iosSimulatorArm64()).forEach { iosTarget ->
         iosTarget.binaries.framework {
             baseName = "common"
             isStatic = true
@@ -181,12 +181,6 @@ buildkonfig {
             buildConfigField(STRING, "ADMOB_BANNER_UNIT_ID", bannerAdUnitIdAndroid)
             buildConfigField(STRING, "ADMOB_REWARDED_UNIT_ID", rewardedAdUnitIdAndroid)
             buildConfigField(STRING, "ADMOB_INTERSTITIAL_UNIT_ID", interstitialAdUnitIdAndroid)
-        }
-        create("iosX64") {
-            buildConfigField(STRING, "GOOGLE_OAUTH_CLIENT_ID", oauthClientIdIos)
-            buildConfigField(STRING, "ADMOB_BANNER_UNIT_ID", bannerAdUnitIdIos)
-            buildConfigField(STRING, "ADMOB_REWARDED_UNIT_ID", rewardedAdUnitIdIos)
-            buildConfigField(STRING, "ADMOB_INTERSTITIAL_UNIT_ID", interstitialAdUnitIdIos)
         }
         create("iosArm64") {
             buildConfigField(STRING, "GOOGLE_OAUTH_CLIENT_ID", oauthClientIdIos)
