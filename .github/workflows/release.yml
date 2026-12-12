@@ -42,7 +42,7 @@ jobs:
     steps:
 
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@d8b3e0c0daf818d599c0b068a95144207febdb22 # v1.0.169
+        uses: Oztechan/Global/actions/setup-gradle-repo@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
 
       - name: Adding secret files
         uses: ./.github/actions/add-secret-files
@@ -106,7 +106,7 @@ jobs:
     steps:
 
       - name: Setup Gradle Repo
-        uses: Oztechan/Global/actions/setup-gradle-repo@d8b3e0c0daf818d599c0b068a95144207febdb22 # v1.0.169
+        uses: Oztechan/Global/actions/setup-gradle-repo@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
 
       - name: Adding secret files
         uses: ./.github/actions/add-secret-files
@@ -118,7 +118,7 @@ jobs:
         run: sudo xcode-select --switch /Applications/Xcode_26.6.app
 
       - name: Disable Kotlin incremental native for CI
-        uses: Oztechan/Global/actions/disable-kotlin-incremental-native@d8b3e0c0daf818d599c0b068a95144207febdb22 # v1.0.169
+        uses: Oztechan/Global/actions/disable-kotlin-incremental-native@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
