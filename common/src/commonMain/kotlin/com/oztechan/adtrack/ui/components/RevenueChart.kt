@@ -29,12 +29,12 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.oztechan.adtrack.core.util.formatCurrency
 import com.oztechan.adtrack.domain.model.RevenuePoint
 import com.oztechan.adtrack.ui.theme.AdTrackTheme
 import kotlinx.datetime.LocalDate
-import org.jetbrains.compose.ui.tooling.preview.Preview
 
 private enum class ChartType { BAR, LINE }
 
