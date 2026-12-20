@@ -51,6 +51,15 @@ These third parties (Google AdMob, Google Play Services, Firebase Analytics, and
 
 We value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it (including on-device encrypted storage for your sign-in token). But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and we cannot guarantee its absolute security.
 
+## Data Deletion
+
+AdTrack has no backend and keeps no account or personal data on any server, so there is nothing stored with us to delete. You remain in control of your data:
+
+- **Sign out** in the app, or **uninstall** it, to remove your sign-in token and any cached data from your device.
+- You can **reset your advertising identifier** in your device settings at any time.
+
+To request deletion of data processed by Google on our behalf (AdMob, Firebase Analytics, Firebase Crashlytics), or for any question about deletion, contact us at oztechan@gmail.com and we will help.
+
 ## Links to Other Sites
 
 This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
