@@ -67,7 +67,9 @@ kotlin {
             implementation(compose.foundation)
             implementation(compose.material3)
             implementation(compose.materialIconsExtended)
-            implementation(compose.components.uiToolingPreview)
+            // The compose.components accessor is deprecated and its iOS variant does not
+            // expose androidx.compose.ui.tooling.preview; the direct artifact does.
+            implementation(libs.common.composeUiToolingPreview)
 
             libs.common.apply {
                 implementation(navigationCompose)
