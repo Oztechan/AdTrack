@@ -7,11 +7,11 @@ import java.io.File
 
 object ProjectSettings {
 
-    private const val MAYOR_VERSION = 0
+    private const val MAYOR_VERSION = 1
     private const val MINOR_VERSION = 0
 
-    // Fresh project — no historical offset. Version code == git commit count.
-    private const val VERSION_DIF = 0
+    // Offset so the first master release reads 1.0.0: patch = commitCount - VERSION_DIF.
+    private const val VERSION_DIF = 260
     private const val BASE_VERSION_CODE = 0
 
     const val PROJECT_ID = "com.oztechan.adtrack"
