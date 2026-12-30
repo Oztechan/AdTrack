@@ -8,7 +8,7 @@ on:
 jobs:
 
   PublishRelease:
-    uses: Oztechan/Global/.github/workflows/reusable-publish.yml@a662fc394e6c617ad09a26612f61a84b21888316 # v1.0.171
+    uses: Oztechan/Global/.github/workflows/reusable-publish.yml@aca2276a46be10a0d65b9aacf1c1bb2c37cb50c1 # v1.0.173
     with:
       slack_channel: "adtrack-github"
     secrets:
