@@ -83,7 +83,7 @@ dependencies {
     implementation(libs.android.userMessagingPlatform)
     // Renders @Preview composables in the Android Studio preview pane.
     debugImplementation(compose.uiTooling)
-    implementation(compose.components.uiToolingPreview)
+    implementation(libs.common.composeUiToolingPreview)
     implementation(platform(libs.android.firebaseBom))
     implementation(libs.android.firebaseAnalytics)
 

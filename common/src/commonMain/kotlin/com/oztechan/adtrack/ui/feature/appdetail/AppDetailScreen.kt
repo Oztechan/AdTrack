@@ -29,6 +29,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.oztechan.adtrack.ads.banner.BannerAd
@@ -47,7 +48,6 @@ import com.oztechan.adtrack.ui.components.seriesTitle
 import com.oztechan.adtrack.ui.theme.AdTrackTheme
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.datetime.LocalDate
-import org.jetbrains.compose.ui.tooling.preview.Preview
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf
 
