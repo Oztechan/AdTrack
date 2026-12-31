@@ -92,7 +92,7 @@ jobs:
           serviceAccountJson: service_account.json
           packageName: com.oztechan.adtrack
           releaseFiles: androidApp-release.aab
-          track: internal
+          tracks: internal
           status: completed
 
       - name: Set Job Status
